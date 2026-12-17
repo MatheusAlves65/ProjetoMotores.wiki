@@ -1,7 +1,6 @@
 # Wiki do Laboratório — ProjetoMotores
 
-Aqui eu documento tudo o que faço no laboratório: montagem, firmware, ensaios, problemas e decisões.
-O código fica no [repositório](https://github.com/MatheusAlves65/ProjetoMotores); esta wiki explica **o que** foi feito, **por quê** e **como reproduzir**.
+
 
 ## Containers
 
